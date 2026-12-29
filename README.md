@@ -39,7 +39,8 @@ My approach is to understand the problem first, create clarity around the proces
 
 I am developing a collection of reusable examples and case studies focused on quality, project governance and process improvement. These will use fictional or anonymized data and respect employer and client confidentiality.
 
-- [Personal portfolio source](https://github.com/Bridalia/bridalia.github.io)
+- [Professional portfolio and career timeline](https://bridalia.github.io/)
+- [Portfolio source](https://github.com/Bridalia/bridalia.github.io)
 - [LinkedIn](https://www.linkedin.com/in/bridaliaubaldo/)
 
 ---
