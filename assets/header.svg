@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
+<title id="title">Bridalia Ubaldo — Quality engineering, project management, process innovation</title><desc id="desc">An elegant golden lotus connected to an emerald circuit board.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a211d"/><stop offset=".6" stop-color="#10382d"/><stop offset="1" stop-color="#0a2724"/></linearGradient>
+  <radialGradient id="center"><stop stop-color="#448773" stop-opacity=".35"/><stop offset="1" stop-color="#448773" stop-opacity="0"/></radialGradient>
+  <linearGradient id="petal" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#9f8250"/><stop offset=".5" stop-color="#e5c681"/><stop offset="1" stop-color="#fff0bd"/></linearGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#71ad9b" opacity=".27"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="318" rx="19" fill="url(#bg)" stroke="#a88b51" stroke-opacity=".85" stroke-width="2"/>
+<path d="M627 22h341v276H627Z" fill="url(#grid)" opacity=".55"/>
+<circle cx="802" cy="147" r="157" fill="url(#center)"/>
+<g fill="none" stroke="#78af9d" stroke-width="1.4" opacity=".65">
+ <path d="M987 75h-52l-34 34h-28M985 116h-42l-41 40h-30M985 226h-47l-38-38h-24M983 264h-82l-32-32"/>
+ <path d="M615 65h72l36 37M614 111h48l33 33h25M615 245h62l32-32M623 278h72l32-35"/>
+ <circle cx="615" cy="65" r="3.5"/><circle cx="614" cy="111" r="3.5"/><circle cx="615" cy="245" r="3.5"/><circle cx="623" cy="278" r="3.5"/>
+ <circle cx="987" cy="75" r="3.5"/><circle cx="985" cy="116" r="3.5"/><circle cx="985" cy="226" r="3.5"/><circle cx="983" cy="264" r="3.5"/>
+</g>
+<circle cx="798" cy="156" r="110" fill="none" stroke="#b99a62" opacity=".32" stroke-width="1" stroke-dasharray="2 6"/>
+<g transform="translate(798 190)" fill="none" stroke="url(#petal)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+ <!-- centered, layered lotus petals -->
+ <path d="M0 43C-51 18-72-45 0-124C72-45 51 18 0 43Z" fill="#143c32" fill-opacity=".7"/>
+ <path d="M0 43C-63 25-106-24-105-87C-42-78-10-37 0 43Z" fill="#143c32" fill-opacity=".85"/>
+ <path d="M0 43C63 25 106-24 105-87C42-78 10-37 0 43Z" fill="#143c32" fill-opacity=".85"/>
+ <path d="M0 43C-69 58-118 33-143-17C-90-36-45-10 0 43Z" fill="#143c32"/>
+ <path d="M0 43C69 58 118 33 143-17C90-36 45-10 0 43Z" fill="#143c32"/>
+ <path d="M0 43C-39-2-30-55 0-84C30-55 39-2 0 43Z" fill="#153f33" stroke-width="3"/>
+ <path d="M0 43L0-53 M0 43L-75-50 M0 43L75-50 M0 43L-108 4 M0 43L108 4" stroke-width="1.3" opacity=".7"/>
+ <path d="M-57 64H57M-35 75h70" stroke="#81b7a2" stroke-width="1.2"/>
+ <circle cx="0" cy="-124" r="4" fill="#e8c981" stroke="none"/>
+ <circle cx="-143" cy="-17" r="3.5" fill="#e8c981" stroke="none"/>
+ <circle cx="143" cy="-17" r="3.5" fill="#e8c981" stroke="none"/>
+</g>
+<g font-family="Georgia, 'Times New Roman', serif">
+  <text x="47" y="126" font-size="53" fill="#f6f0e2" font-weight="normal" letter-spacing="-1">Bridalia Ubaldo</text>
+  <text x="49" y="235" font-size="25" font-style="italic" fill="#e6cb91">Procesos claros, soluciones inteligentes.</text>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="50" y="62" font-size="12" font-weight="bold" letter-spacing="3.1" fill="#a2c8b4">QUALITY · STRATEGY · DELIVERY</text>
+  <path d="M50 145H579" stroke="#b99a62" stroke-width="1"/>
+  <text x="50" y="174" font-size="17" font-weight="bold" letter-spacing=".25" fill="#d9e9e3">Quality Engineering | Project Management</text>
+  <text x="50" y="193" font-size="15" fill="#b2d5c6">Process Innovation &amp; Digital Transformation</text>
+  <text x="50" y="278" font-size="11" font-weight="bold" letter-spacing="2.6" fill="#a1c5b3">10+ YEARS IN IT  /  CONTINUOUS IMPROVEMENT</text>
+</g>
+</svg>
