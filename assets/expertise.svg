@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="183" viewBox="0 0 1000 183" role="img" aria-label="Core expertise: quality engineering, project governance, process innovation">
+<defs><linearGradient id="green" x1="0" x2="1"><stop stop-color="#102d27"/><stop offset="1" stop-color="#0d3b31"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="181" rx="16" fill="url(#green)" stroke="#ac915b" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="29" y="34" font-size="12" letter-spacing="3" font-weight="bold" fill="#d9c28b">CORE EXPERTISE</text>
+<g stroke="#79b4a0" stroke-width="1" fill="none" opacity=".5"><path d="M29 49H970"/><circle cx="29" cy="49" r="3" fill="#e0c891"/><circle cx="970" cy="49" r="3" fill="#e0c891"/></g>
+<g>
+<rect x="29" y="64" width="300" height="91" rx="10" fill="#173f35" stroke="#80b5a2"/>
+<rect x="350" y="64" width="300" height="91" rx="10" fill="#173f35" stroke="#80b5a2"/>
+<rect x="671" y="64" width="300" height="91" rx="10" fill="#173f35" stroke="#80b5a2"/>
+</g>
+<g font-size="20" fill="#f0ece2" font-weight="bold">
+<text x="47" y="104">Quality Engineering</text>
+<text x="368" y="104">Project Governance</text>
+<text x="689" y="104">Process Innovation</text>
+</g>
+<g font-size="12.5" fill="#cee3d9">
+<text x="47" y="128">API · E2E · SQL · Risk-based testing</text>
+<text x="368" y="128">Scope · Delivery · Stakeholders</text>
+<text x="689" y="128">ERP / CRM · Automation · ISO 9001</text>
+</g>
+<g font-size="12" font-weight="bold" fill="#dbbe80"><text x="290" y="83">01</text><text x="611" y="83">02</text><text x="932" y="83">03</text></g>
+</g></svg>
